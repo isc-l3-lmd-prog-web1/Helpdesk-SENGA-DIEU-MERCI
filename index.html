@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HelpDesk - Accueil</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+/* HEADER */
+header{
+  background:#2b5876;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+/* NAV */
+nav{
+  background:#222;
+}
+
+.menu{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.menu a{
+  color:white;
+  padding:12px;
+  text-decoration:none;
+}
+
+.menu a:hover{
+  background:#4e4376;
+}
+
+/* CONTAINER */
+.container{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+
+h2{
+  margin-bottom:15px;
+}
+
+p,li{
+  line-height:1.6;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  margin:20px;
+  color:#666;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+
+  .menu{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  header h1{
+    font-size:22px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>HelpDesk</h1>
+  <p>Centre d'aide en ligne</p>
+</header>
+
+<nav>
+  <div class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="faq.html">FAQ</a>
+    <a href="tips.html">Conseils</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">À propos</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<h2>Bienvenue</h2>
+
+<p>
+HelpDesk est un site qui vous aide à trouver rapidement des réponses à vos questions.
+</p>
+
+<h3>Nos services :</h3>
+
+<ul>
+<li>FAQ interactive</li>
+<li>Conseils pratiques</li>
+<li>Support utilisateur</li>
+<li>Contact rapide</li>
+<li>Informations fiables</li>
+</ul>
+
+</div>
+
+<footer>
+© 2026 - HelpDesk
+</footer>
+
+<script>
+// JS prêt pour extensions futures
+</script>
+
+</body>
+</html>

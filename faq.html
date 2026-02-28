@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HelpDesk - FAQ</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* HEADER */
+header{
+background:#2b5876;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* NAV */
+nav{
+background:#222;
+}
+
+.menu{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.menu a{
+color:white;
+padding:12px;
+text-decoration:none;
+}
+
+.menu a:hover{
+background:#4e4376;
+}
+
+/* CONTAINER */
+.container{
+max-width:800px;
+margin:20px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+/* SEARCH */
+#search{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* FAQ */
+.faq{
+border-bottom:1px solid #ddd;
+padding:12px;
+cursor:pointer;
+}
+
+.faq h3{
+font-size:16px;
+color:#2b5876;
+}
+
+.faq p{
+display:none;
+margin-top:8px;
+font-size:14px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+margin:20px;
+color:#666;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+
+.menu{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FAQ</h1>
+<p>Questions fréquentes</p>
+</header>
+
+<nav>
+<div class="menu">
+<a href="index.html">Accueil</a>
+<a href="faq.html">FAQ</a>
+<a href="tips.html">Conseils</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">À propos</a>
+</div>
+</nav>
+
+<div class="container">
+
+<input id="search" placeholder="Rechercher...">
+
+<div class="faq">
+<h3>Comment créer un compte ?</h3>
+<p>Allez sur la page inscription.</p>
+</div>
+
+<div class="faq">
+<h3>Mot de passe oublié ?</h3>
+<p>Utilisez la récupération.</p>
+</div>
+
+<div class="faq">
+<h3>Service gratuit ?</h3>
+<p>Oui, totalement gratuit.</p>
+</div>
+
+<div class="faq">
+<h3>Comment contacter ?</h3>
+<p>Via la page contact.</p>
+</div>
+
+</div>
+
+<footer>© 2026 - HelpDesk</footer>
+
+<script>
+
+// OUVERTURE FAQ
+document.querySelectorAll(".faq").forEach(f=>{
+
+f.onclick=()=>{
+
+let p=f.querySelector("p");
+
+p.style.display = 
+(p.style.display=="block")?"none":"block";
+
+}
+
+});
+
+// RECHERCHE
+document.getElementById("search").oninput=function(){
+
+let v=this.value.toLowerCase();
+
+document.querySelectorAll(".faq").forEach(f=>{
+
+f.style.display=
+f.textContent.toLowerCase().includes(v)
+?"block":"none";
+
+});
+
+};
+
+</script>
+
+</body>
+</html>
